@@ -1,16 +1,84 @@
-## Hi there 👋
-
-<!--
-**pzm-1/pzm-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+潘子墨 · pzm-1
+人工智能专业 2026 级本科生 ｜ 方向：AI 应用开发 · 后端开发
+我做的东西都很小，但每一件都要求别人能跑起来。
+本科阶段我只相信一件事：学历决定起点，交付决定终点。
+￼
+当前焦点
+正在执行一份 9 周工程能力训练计划（2026.11 – 2027.01）：每周一条主线，周末交出一条可验收的产出。
+阶段
+主题
+状态
+W1 – W5
+工具链 · Python 工程化 · 数据层
+✅ 已完成
+W6
+第一个可上线的项目（Web 化 + 部署）
+🚧 进行中
+W7 – W10
+期末复盘 · 知识沉淀
+⏳ 计划中
+￼
+我在练的四层能力
+层
+能力
+具体内容
+L3
+背书资产
+GitHub 持续提交 · 上线项目 · 实习经历
+L2
+理解力
+数学直觉 · 英文一手文档
+L1
+工程交付
+模块化 · 单元测试 · 部署 · 文档
+L0
+工具链
+Git · 终端 · 环境与依赖管理
+前三层靠练，第四层是练成之后自然长出来的结果——而不是反过来。
+￼
+项目
+codestat
+扫描指定目录，统计 Python 文件的有效代码行数并输出报告。
+• 递归遍历，自动跳过虚拟环境与缓存目录（用 dirs[:] 剪枝）
+• 逐文件统计非空行，汇总输出
+• 配 pytest 单元测试
+Pythonos.walkpytest
+assignment-tracker
+课程作业管理工具：双表关联存储，到期作业自动推送到飞书群。
+• courses / assignments 双表 + 外键
+• 按截止日期排序展示，支持标记完成
+• 通过飞书 Webhook 推送当日到期作业
+• .env 隔离敏感密钥
+PythonSQLite飞书 Webhook
+￼
+技术栈（诚实版）
+状态
+内容
+能独立交付
+Python（标准库 / sqlite3 / pytest）
+正在使用
+Git · 终端 · FastAPI
+计划学习
+Java（2027 春）· 数据结构与算法（2027 寒假）
+不写"精通"，只用"能用它交出什么东西"来衡量。
+￼
+四年路线
+阶段
+主题
+关键动作
+大一
+工程地基
+工具链、第一个完整项目、绩点守住前 30%
+大二
+系统能力
+数据结构 / 数据库 / 操作系统、第一段暑期实习
+大三
+实战验证
+大厂暑期实习、提前批投递、项目讲到能讲 30 分钟
+大四
+收获落地
+秋招主战场、毕业设计、Plan B 就位
+￼
+联系
+• 有问题或想交流，发 Issue 是最快的方式
+• 如果你也在学 AI 应用开发，欢迎一起讨论
